@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device.width, initial-scale=1.0" />
+		<title> 
+			NostalGames - Street Fighter
+		</title>
+		<link rel="icon" href="../media/img/logo.png" type="image/png" />
+		<link rel="stylesheet" href="../style/menue.css" /><!-- CSS Menü für alle Seiten -->
+		<link rel="stylesheet" href="../style/style.css" /><!-- CSS für alle Seiten -->
+		<link rel="stylesheet" href="../style/games.css" /><!-- CSS für alle Game Seiten -->
+		<style>
+			@font-face { /* Street Fighter Schrift - Für etwas Variation */
+				font-family: 'streetfighter' ;
+				src: url('../style/act-of-rejection/Act_Of_Rejection.ttf') ;
+			}
+			
+			h2, h4, .sideinfoHead {
+				font-family: streetfighter ;
+			}
+			
+			.img_in_text { /* Formatierung des BIldes im Text */
+				float: right ;
+				margin-top: -2em ;
+				margin-right: 0em ;
+				margin-left: 1.5em ;
+			}
+			
+			.gp_sec { /* Gameplay section - inGame Bilder */
+				display: flex ;
+				flex-direction: column ;
+				
+				& figure:first-of-type {
+					margin-top: 2em ;
+				}
+				
+				& figure {
+					margin-top: 1em ;
+					max-width: 24.3em ;
+					align-self: center ;
+				}
+				
+				& img {
+					border: solid 3px #808080 ;
+					max-width: 24em ;
+				}
+			}
+			
+			footer div {
+				font-family: streetfighter ;
+			}
+			
+			
+		</style>
+	</head>
+	<body>
+		<header>
+			<a href="../index.html"><img class="logo" src="../media/img/logo.png" alt="NostalGames logo" /></a>
+			<h1><a href="../index.html"><span class="logo_name"><span class="logo_firstLetter">N</span>ostal<span class="logo_secondLetter">G</span>ames</span></a></h1>
+		
+			<nav id="Hauptnav"> <!-- Navigationsmenü ------------- Action, Adventure, Rollenspiel, Strategie und Sonstige -->
+				<div class="Icon Phone">&#xf394;</div>
+				
+				<nav-menu class="menu-first">
+					<menu-head class="menu-first">Action</menu-head>
+					<menu-body>
+						<a href="../pages/qbert.html">Q*bert</a>
+						<a href="../pages/galaga.html">Galaga</a>
+						<a href="../pages/streetfighter.html">Streetfighter</a>
+					</menu-body>
+				</nav-menu>
+				<nav-menu>
+					<menu-head>Adventure</menu-head>
+					<menu-body>
+						<a href="../pages/streetfighter.html">Streetfighter</a>
+					</menu-body>
+				</nav-menu>
+				<nav-menu>
+					<menu-head>Rollenspiel</menu-head>
+					<menu-body>
+						<a href="../pages/qbert.html">Q*bert</a>
+						<a href="../pages/galaga.html">Galaga</a>
+						<a href="../pages/streetfighter.html">Streetfighter</a>
+					</menu-body>
+				</nav-menu>
+				<nav-menu>
+					<menu-head>Strategie</menu-head>
+					<menu-body>
+						<a href="../pages/qbert.html">Q*bert</a>
+						<a href="../pages/streetfighter.html">Streetfighter</a>
+					</menu-body>
+				</nav-menu>
+				<nav-menu class="menu-last">
+					<menu-head  class="menu-last">Sonstige</menu-head>
+					<menu-body>
+						<a href="../pages/timeline.html">Timeline</a>
+					</menu-body>
+				</nav-menu>
+			</nav>
+		
+		</header>
+		
+		<article>
+			<div class="border_bg">
+				<h2>Street Fighter</h2>
+			</div>
+			<section>
+				<table class="Steckbrief" border="0">
+						<h3 class="SteckbriefHead">Steckbrief</h3>
+					<tbody>
+						<tr>
+							<th scope="row">Release</th>
+							<td>1987</td>
+						</tr>
+						<tr>
+							<th scope="row">Developer</th>
+							<td>Capcom</td>
+						</tr>
+						<tr>
+							<th scope="row">Platforms</th>
+							<td>Arcade, various home consoles</td>
+						</tr>
+						<tr>
+							<th scope="row">Genre</th>
+							<td>Fighting</td>
+						</tr>
+						<tr>
+							<th scope="row">Special Feature</th>
+							<td>Introduction of Special Moves</td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+			
+			
+			<section>
+				<div class="border_bg">
+					<h3>Description</h3>
+				</div>
+				<p> <!-- chatGPT generierter text -->
+					Street Fighter is a fighting game where players assume the role of a martial artist competing in a worldwide tournament. Players engage in one-on-one combat, utilizing a combination of standard attacks and special moves, such as Ryu's Hadouken.
+				</p>
+			</section>
+				
+			<section>
+				<div class="border_bg">
+					<h3>Classification</h3>
+				</div>
+				<p> <!-- chatGPT generierter text -->
+					Street Fighter introduced mechanics that became foundational to the fighting game genre, including special move inputs and diverse character abilities. It set the stage for its highly successful sequel, Street Fighter II, which further popularized the genre.
+				</p>
+			</section>
+			
+			<section>
+				<div class="border_bg">
+					<h3>Media</h3>
+				</div>
+				
+				<div class="media_collection">
+					<img class="pic" src="../media/Bilder/sf-cover.jpg" alt="qbert_ingame" />
+					<img class="pic" src="../media/Bilder/sf_ig1.png" alt="sf_ig" />
+					
+					<iframe class="vid" src="https://www.youtube.com/embed/6b3xNeoMYBU?si=v2YqNDVBjhyF2tqF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					
+					
+				</div>
+			</section>
+			
+		</article>
+		
+		<footer>
+			<p>&copy NostalGames</p>
+		</footer>
+	
+	</body>
+</html>
